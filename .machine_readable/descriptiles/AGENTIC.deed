@@ -1,0 +1,17 @@
+;; SPDX-License-Identifier: MPL-2.0
+;; SPDX-FileCopyrightText: 2026 Jonathan D.A. Jewell <j.d.a.jewell@open.ac.uk>
+;; AGENTIC.deed -- AI agent constraints and capabilities, descriptile form.
+;; Migrated from .machine_readable/descriptiles/AGENTIC.a2ml (SD007; A2ML retired), template-first from
+;; rsr-template-repo#623. Identity, chora tie, phenotypic expression and
+;; practical operation are recorded in README.adoc beside this file. The
+;; comment-carried constraints of the source are edicts, not description,
+;; and are not restated here.
+(descriptile-deed
+  :schema-version "1.0.0"
+  :canonical-name "squeakwell"
+  :of-chora #u8"chora-registry:github.com/hyperpolymath/squeakwell"
+  :affirmed "2027-01-02" :affirmed-by agent
+  :version "0.1.0" :last-updated "2026-04-11"
+  (permissions :source #t :tests #t :docs #t :config #t :create-files #t)
+  (integrity :fail-closed #t :require-evidence-per-step #t :allow-silent-skip #f
+    :require-rerun-after-fix #t :release-claim-requires-hard-pass #t))
