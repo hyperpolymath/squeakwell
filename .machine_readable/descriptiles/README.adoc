@@ -1,0 +1,50 @@
+// SPDX-License-Identifier: CC-BY-SA-4.0
+// SPDX-FileCopyrightText: 2026 Jonathan D.A. Jewell <j.d.a.jewell@open.ac.uk>
+= squeakwell descriptiles
+
+These descriptive deeds record what is, not normative contractile
+set-points. This directory now holds `AGENTIC.deed`, migrated from
+`.machine_readable/descriptiles/AGENTIC.a2ml` under SD007 (A2ML retired); the source and the remaining
+descriptiles stay where they are until their own migration.
+
+== Deep chora integration: really-is, practice, phenotype
+
+A descriptile is not a manifest pointer. Deep-integrated in the chora, it
+says what the repository *really is*, how it is working in practice, and
+how that identity is expressed across the tree, its wider phenotypic
+expression:
+
+* *Really-is (identity):* Database recovery through cross-modal constraint propagation: eight modalities as witnesses, a progressive type ratchet, and drift-to-zero convergence (repository description). Its `0-AI-MANIFEST.a2ml` still carries the template placeholder `[YOUR-REPO-NAME]`; that placeholder is not identity and is not carried into the deed.
+* *Working in practice (operation):* Permissions and maintenance-integrity are exactly those of the source: all five edit/create permissions `#t`, fail-closed, evidence per step, no silent skip, rerun after fix, hard pass for release claims. Nothing was added.
+* *Phenotypic expression:* the expressed form across the tree: gates that
+  actually run, docs and status evidence, carve-outs with their unblock
+  conditions, and what a green check does or does not prove. A descriptile
+  claiming a phenotype the tree does not express is drift (Hypatia
+  SD004/SD007 territory). There is no `*_chora.deed` in this repository
+  yet, so `AGENTIC.deed` binds by `:canonical-name` and the vocarium-form
+  `:of-chora` registry name naming the actual forge path; no
+  registry-confirmed repo UUID is invented. When the chora deed lands,
+  its `(agentic)` clause is kept for arrival-pack compatibility and this
+  descriptile binds to that identity.
+
+== AGENTIC descriptile, BoJ agentic cartridge, and NeSy
+
+`AGENTIC.deed` in this directory is the descriptile target for agent
+permissions and gating (Hypatia SD007; A2ML is retired), migrated from
+`.machine_readable/descriptiles/AGENTIC.a2ml`, which is retained until the remaining descriptiles migrate. It
+is not the BoJ agentic cartridge: `stuff-of-awe/boj-server-cartridges`
+`cartridges/cross-cutting/agentic/agent-mcp/` is an OODA session enforcer
+(`cartridge.json` tools `agent_new_session`/`agent_transition`/
+`agent_validate_ooda`, Idris ABI `abi/AgentMcp/Protocol.idr` with
+`ToolCall`, `PlanStep`, `Coordination`, `SafetyCheck` and `MemoryType`).
+Recognise that cartridge form on its own terms; do not flatten it into a
+generic AGENTIC descriptile, and do not read this descriptile as
+configuring it.
+
+Likewise the NEUROSYM descriptile here is not the BoJ NeSy cartridge:
+`cartridges/cross-cutting/nesy/nesy-mcp/` is a neural-symbolic
+harmonisation engine (`nesy_harmonize`, symbolic truth overrides neural
+probability; `abi/NesyMcp/Protocol.idr` with `ReasoningMode`,
+`ProofStatus`, `DriftKind` and `MergeStrategy`). The NEUROSYM source
+records Hypatia scan configuration; the cartridge exposes NeSy tooling
+to a host. Keep the forms distinct.

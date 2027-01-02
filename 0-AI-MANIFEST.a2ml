@@ -17,7 +17,7 @@ These 6 a2ml files MUST exist in `.machine_readable/descriptiles/` ONLY:
 1. **STATE.a2ml** - Project state, progress, blockers
 2. **META.a2ml** - Architecture decisions, governance
 3. **ECOSYSTEM.a2ml** - Position in ecosystem, relationships
-4. **AGENTIC.a2ml** - AI agent interaction patterns
+4. **AGENTIC.deed** - AI agent interaction patterns (descriptile form, SD007; see `.machine_readable/descriptiles/README.adoc`)
 5. **NEUROSYM.a2ml** - Neurosymbolic integration config
 6. **PLAYBOOK.a2ml** - Operational runbook
 
